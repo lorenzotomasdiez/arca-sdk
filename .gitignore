@@ -1,0 +1,47 @@
+# Credentials
+# The user's fiscal certificate and private key must never leave their own
+# infrastructure (PRD objetivo O2). Nothing key-shaped gets committed.
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.npm/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Test / cache artifacts
+.cache/
+.turbo/
+.vitest/
+
+# Lima VM
+# The VM's state lives in ~/.lima/arca-sdk (disk image, cidata.iso, logs), not
+# in the repo. The sandbox definition itself stays local for now.
+lima.yaml
+lima.local.yaml
+
+# Tooling state written inside the VM's /workspace mount
+.claude/
+.lavish/
+
+# macOS
+.DS_Store
+
+.tech-blueprint-probes/
+
+# Planning documents (PRD + technical blueprint)
+docs/
